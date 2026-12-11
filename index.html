@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Иван Петров — инженер по тестированию ПО (QA)</title>
+<meta name="description" content="Портфолио инженера по тестированию: тест-кейсы, баг-репорты, тестирование веб и мобильных приложений, REST API.">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #1f2430;
+    --muted: #5b6270;
+    --accent: #2f6fed;
+    --accent-soft: #e8effd;
+    --line: #e3e6ec;
+    --green: #1e9e6a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header {
+    background: linear-gradient(135deg, #1c2b4a 0%, #2f6fed 100%);
+    color: #fff;
+    padding: 56px 0 48px;
+  }
+  header h1 { font-size: 32px; margin-bottom: 8px; }
+  header p.sub { font-size: 17px; opacity: .9; max-width: 640px; }
+  .chips { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: rgba(255,255,255,.14);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 13px;
+  }
+  section { padding: 36px 0; }
+  h2 { font-size: 22px; margin-bottom: 18px; }
+  h2::after {
+    content: "";
+    display: block;
+    width: 46px; height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin-top: 8px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  .card h3 { font-size: 17px; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  .card ul { margin: 10px 0 0 18px; color: var(--muted); font-size: 15px; }
+  .card li { margin-bottom: 4px; }
+  .tag { color: var(--accent); font-size: 13px; font-weight: 600; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin-top: 12px;
+  }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--accent-soft); font-weight: 600; }
+  .bug {
+    border-left: 4px solid var(--green);
+    background: var(--card);
+    border-radius: 0 14px 14px 0;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    border-top: 1px solid var(--line);
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .bug .id { color: var(--green); font-weight: 700; font-size: 13px; letter-spacing: .3px; }
+  .bug h3 { margin: 6px 0 8px; font-size: 16px; }
+  .bug p, .bug li { color: var(--muted); font-size: 15px; }
+  .bug ul { margin: 6px 0 0 18px; }
+  .note {
+    background: #fff8e6;
+    border: 1px dashed #e0b84e;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #7a5c14;
+    margin-bottom: 16px;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .contact { margin-top: 8px; font-size: 15px; }
+  @media (max-width: 560px) {
+    header h1 { font-size: 26px; }
+    th, td { padding: 6px 8px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1>Иван Петров</h1>
+    <p class="sub">Инженер по тестированию ПО (QA). Переход из юридической практики — точность формулировок, работа с требованиями, аккуратная документация.</p>
+    <div class="chips">
+      <span class="chip">Тест-кейсы</span>
+      <span class="chip">Чек-листы</span>
+      <span class="chip">Баг-репорты</span>
+      <span class="chip">Регрессионное тестирование</span>
+      <span class="chip">REST API · Postman</span>
+      <span class="chip">SQL</span>
+      <span class="chip">DevTools</span>
+      <span class="chip">Android · ADB</span>
+      <span class="chip">TestRail</span>
+      <span class="chip">English B2</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2>О себе</h2>
+    <div class="card">
+      <p>Пришёл в QA из юридической практики — и это моя сила: привычка к точности формулировок, работа с требованиями и регламентами напрямую переносятся в тестирование: разбор технического задания, пограничные значения, документирование дефектов.</p>
+      <p style="margin-top:10px;">Прошёл профессиональную переподготовку «Оценка качества программного обеспечения» (ИРПО, 2026). Практикуюсь на собственных проектах: веб-сайты, Android-приложения, REST API.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Проекты</h2>
+
+    <div class="card">
+      <h3>Помощник тестировщика мобильных приложений <span class="tag">desktop · Python</span></h3>
+      <p>Настольное приложение (Python, Tkinter, ADB), которое я написал самостоятельно: автоматизирует рутину мобильного тестировщика — установка/запуск приложений на устройстве через adb, сбор сведений об устройстве и установленных пакетах.</p>
+      <!-- TODO: вставить 1-2 скриншота интерфейса программы и ссылку на исходник/архив, если готовы открыть код -->
+      <ul>
+        <li>Стек: Python, Tkinter, ADB (Android Debug Bridge).</li>
+        <li>Работает офлайн, без зависимости от облачных сервисов.</li>
+        <li>Использую в собственной практике тестирования Android-приложений.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Роль тест-менеджера в учебном проекте <span class="tag">практика · курс ИРПО</span></h3>
+      <p>Учебный проект по тестированию веб-приложения бронирования: планирование и организация тестирования небольшой команды.</p>
+      <ul>
+        <li>Составил план тестирования, распределил задачи между участниками.</li>
+        <!-- TODO: уточнить фактические цифры: сколько тест-кейсов, сколько багов найдено -->
+        <li>Ведение тестовой документации, отчёт о результатах тестирования.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Тестирование и SEO-аудит веб-сайта <span class="tag">веб · продакшен</span></h3>
+      <p>Функциональное и кроссбраузерное тестирование работающего сайта (Chrome, Firefox, DevTools), проверка соответствия требованиям поисковых систем: семантика страниц, мета-теги, корректность индексации.</p>
+      <!-- TODO: при желании — ссылка на сам сайт (petrovaeaz.ru) и пару конкретных найденных/исправленных дефектов -->
+    </div>
+
+    <div class="card">
+      <h3>Практика тестирования REST API <span class="tag">Postman</span></h3>
+      <p>Проверка статус-кодов и валидация JSON-ответов учебного и продакшен-API; негативные сценарии: некорректные параметры, отсутствие обязательных полей.</p>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Примеры документации</h2>
+
+    <div class="note">Раздел-шаблон: подставьте сюда 2–3 своих реальных тест-кейса и 1–2 настоящих баг-репорта (можно с учебных проектов, без чувствительных данных).</div>
+
+    <div class="card">
+      <h3>Пример тест-кейса</h3>
+      <table>
+        <tr><th style="width:26%">Поле</th><th>Значение</th></tr>
+        <tr><td>ID</td><td>TC-001</td></tr>
+        <tr><td>Заголовок</td><td>Авторизация с валидными данными</td></tr>
+        <tr><td>Предусловия</td><td>Пользователь зарегистрирован; открыта страница входа</td></tr>
+        <tr><td>Шаги</td><td>1. Ввести корректный e-mail<br>2. Ввести корректный пароль<br>3. Нажать «Войти»</td></tr>
+        <tr><td>Ожидаемый результат</td><td>Переход в личный кабинет, приветствие с именем пользователя</td></tr>
+        <tr><td>Приоритет</td><td>Высокий</td></tr>
+      </table>
+    </div>
+
+    <div class="bug">
+      <span class="id">BUG-001 · СРЕДНИЙ ПРИОРИТЕТ</span>
+      <h3>Форма регистрации принимает e-mail без доменной части</h3>
+      <p><b>Шаги воспроизведения:</b></p>
+      <ul>
+        <li>Открыть страницу регистрации.</li>
+        <li>В поле e-mail ввести «user@mail» (без зоны).</li>
+        <li>Заполнить остальные поля валидными данными, нажать «Зарегистрироваться».</li>
+      </ul>
+      <p><b>Фактический результат:</b> регистрация проходит, письмо-подтверждение не доставляется.<br>
+      <b>Ожидаемый результат:</b> валидация отклоняет адрес, выводится сообщение об ошибке.</p>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Образование и курсы</h2>
+    <div class="card">
+      <ul>
+        <li><b>Профессиональная переподготовка:</b> «Оценка качества программного обеспечения», ФГБОУ ДПО ИРПО, 2026.</li>
+        <li><b>Высшее образование:</b> юриспруденция, УрГЮУ им. В.Ф. Яковлева, 2003.</li>
+        <li>Более 20 курсов повышения квалификации: договорная работа, госзакупки, налоги.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <b>Связаться:</b>
+      <div class="contact">E-mail: <a href="mailto:petrovis@petrovaeaz.ru">petrovis@petrovaeaz.ru</a></div>
+      <div class="contact">Резюме на hh.ru: Инженер по тестированию ПО (QA)</div>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
