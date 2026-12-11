@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Юридическое сопровождение — Иван Петров</title>
+<meta name="description" content="Юридическое сопровождение: договорная работа, закупки по 44-ФЗ и 223-ФЗ, кадровые процедуры, обращения граждан, подготовка юридических документов. Высшее юридическое образование (УрГЮУ, 2003).">
+<link rel="canonical" href="https://petrovisz.ru/legal.html">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --ink: #1f2430;
+    --muted: #5b6270;
+    --accent: #177a52;
+    --accent-soft: #e2f3ec;
+    --line: #e3e6ec;
+    --blue: #2f6fed;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  nav.topnav {
+    background: #ffffff;
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .topnav .wrap { display: flex; flex-wrap: wrap; gap: 4px; }
+  .topnav a {
+    padding: 10px 14px;
+    font-size: 14px;
+    color: var(--muted);
+    text-decoration: none;
+    border-radius: 8px;
+  }
+  .topnav a.active { color: #fff; background: var(--accent); font-weight: 600; }
+  .topnav a:hover:not(.active) { background: var(--accent-soft); color: var(--ink); }
+  header {
+    background: linear-gradient(135deg, #123c2c 0%, #177a52 100%);
+    color: #fff;
+    padding: 48px 0 44px;
+  }
+  header h1 { font-size: 32px; margin-bottom: 8px; }
+  header p.sub { font-size: 17px; opacity: .9; max-width: 660px; }
+  .chips { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: rgba(255,255,255,.14);
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 13px;
+  }
+  section { padding: 36px 0; }
+  h2 { font-size: 22px; margin-bottom: 18px; }
+  h2::after {
+    content: "";
+    display: block;
+    width: 46px; height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin-top: 8px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  .card h3 { font-size: 17px; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  .card ul { margin: 10px 0 0 18px; color: var(--muted); font-size: 15px; }
+  .card li { margin-bottom: 4px; }
+  .tag { color: var(--accent); font-size: 13px; font-weight: 600; }
+  ol.steps { margin: 0; padding: 0; list-style: none; counter-reset: step; }
+  ol.steps li {
+    position: relative;
+    padding-left: 46px;
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  ol.steps li::before {
+    counter-increment: step;
+    content: counter(step);
+    position: absolute;
+    left: 0; top: 1px;
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .note {
+    background: #fff8e6;
+    border: 1px dashed #e0b84e;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #7a5c14;
+    margin-bottom: 16px;
+  }
+  .mail-cta {
+    background: var(--accent);
+    color: #fff;
+    border-radius: 14px;
+    padding: 22px 24px;
+  }
+  .mail-cta h3 { margin-bottom: 6px; font-size: 18px; }
+  .mail-cta p { opacity: .92; font-size: 15px; }
+  .mail-cta a {
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  .contact { margin-top: 8px; font-size: 15px; }
+  @media (max-width: 560px) {
+    header h1 { font-size: 26px; }
+    ol.steps li { padding-left: 40px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="wrap">
+    <a href="index.html">Портфолио QA</a>
+    <a href="legal.html" class="active">Юридическое сопровождение</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Юридическое сопровождение</h1>
+    <p class="sub">Иван Петров. Высшее юридическое образование — УрГЮУ им. В.Ф. Яковлева, 2003. Практика: договорная работа, закупки, кадровые процедуры, обращения граждан, налоги.</p>
+    <div class="chips">
+      <span class="chip">Договоры</span>
+      <span class="chip">44-ФЗ</span>
+      <span class="chip">223-ФЗ</span>
+      <span class="chip">Трудовое право</span>
+      <span class="chip">59-ФЗ · обращения граждан</span>
+      <span class="chip">Налоги</span>
+      <span class="chip">Юридические документы</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <h2>Чем могу помочь</h2>
+
+    <div class="card">
+      <h3>Договорная работа <span class="tag">договоры · претензии</span></h3>
+      <p>Анализ договора на риски и невыгодные условия, подготовка типовых форм и протоколов разногласий, претензионная переписка с контрагентами.</p>
+    </div>
+
+    <div class="card">
+      <h3>Государственные и корпоративные закупки <span class="tag">44-ФЗ · 223-ФЗ</span></h3>
+      <p>Проверка комплектов закупочной документации заказчика: соответствие извещению, ошибки и противоречия в документации. Помощь участнику закупки: подготовка заявки, запросы разъяснений, обжалование.</p>
+    </div>
+
+    <div class="card">
+      <h3>Трудовые отношения и кадровые процедуры <span class="tag">ТК РФ</span></h3>
+      <p>Организация и сопровождение процедур по ТК РФ: сокращение штата, увольнения, локальные акты. Пошаговый порядок: уведомления, предложения вакансий, гарантии и компенсации.</p>
+    </div>
+
+    <div class="card">
+      <h3>Обращения граждан <span class="tag">59-ФЗ</span></h3>
+      <p>Для организаций и учреждений: проверка локальных актов на соответствие 59-ФЗ и отраслевым приказам, регламентация работы с обращениями, подготовка корректных ответов.</p>
+    </div>
+
+    <div class="card">
+      <h3>Налоговые вопросы <span class="tag">вычеты · споры</span></h3>
+      <p>Имущественные и социальные вычеты, подготовка позиций и документов для налоговых споров, включая административные иски в суд.</p>
+    </div>
+
+    <div class="card">
+      <h3>Подготовка юридических документов <span class="tag">иски · письма · акты</span></h3>
+      <p>Иски и жалобы, деловая переписка, справочные заключения по вопросу, проверка локальных актов на ошибки, повторы и противоречия.</p>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Как строится работа</h2>
+    <div class="card">
+      <ol class="steps">
+        <li>Вы описываете задачу письменно — по e-mail. Если есть документы (договор, документация, акты), прикладываете их.</li>
+        <li>Я уточняю детали и обозначаю, что именно я сделаю и в какой срок.</li>
+        <li>Мы фиксируем условия работы — объём, сроки, порядок расчётов.</li>
+        <li>Я готовлю результат: документ с пояснениями, при необходимости — с планом дальнейших шагов.</li>
+      </ol>
+    </div>
+    <div class="note">
+      Услуги оказываются по договору в частном порядке. Отдельные категории дел по закону требуют участия адвоката — в таких случаях честно скажу об этом заранее и подскажу, куда обратиться.
+    </div>
+  </section>
+
+  <section>
+    <h2>Образование</h2>
+    <div class="card">
+      <ul>
+        <li><b>Высшее образование:</b> юриспруденция, УрГЮУ им. В.Ф. Яковлева, 2003.</li>
+        <li>Более 20 курсов повышения квалификации: договорная работа, госзакупки, налоги.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="mail-cta">
+      <h3>Описать задачу</h3>
+      <p>Напишите о вашей задаче на <a href="mailto:mail@petrovisz.ru">mail@petrovisz.ru</a> — отвечу с оценкой объёма и сроков.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <b>Связаться:</b>
+      <div class="contact">E-mail: <a href="mailto:mail@petrovisz.ru">mail@petrovisz.ru</a></div>
+      <div class="contact"><a href="index.html">← Портфолио QA</a></div>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
